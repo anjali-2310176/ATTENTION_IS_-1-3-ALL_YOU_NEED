@@ -1,6 +1,7 @@
-# MLOPs
+# ATTENTION IS ALL YOU NEED -2017 IMPLEMENTATION
 
-Machine Learning Operations and Transformer Architecture Implementation
+
+ Transformer Architecture Implementation
 
 ## Overview
 
@@ -9,7 +10,7 @@ This repository contains implementations and explorations of machine learning co
 ## Contents
 
 - `Attention_is_(1_3)ALL_YOU_NEED_.ipynb` - Jupyter notebook implementing attention mechanisms and transformer models
-- `first.py` - Python implementation examples
+  
 
 ## Getting Started
 
